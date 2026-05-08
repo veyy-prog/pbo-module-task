@@ -15,7 +15,7 @@ namespace Sistem_Sekolah
         }
         public override void Aktivitas()
         {
-            Console.WriteLine($"{Nama} sedang belajar di kamar mandi");
+            Console.WriteLine($"{Nama} sedang belajar di kelas.");
         }
 
     }
